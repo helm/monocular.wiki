@@ -1,7 +1,7 @@
 This is the official roadmap for the Monocular project. This project is currently in alpha, and this roadmap illustrates our plan to get to a stable release. It may change between now and then.
 
 ## Beta releases (0.x)
-### 0.2.1
+### 0.2.1 [[Released](https://github.com/helm/monocular/releases/tag/v0.2.1)]
 - Remove same-domain requirement, allow specifying backend address
 - Fix URL link for deployments
 
