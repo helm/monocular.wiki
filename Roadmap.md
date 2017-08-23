@@ -1,4 +1,4 @@
-This is the official roadmap for the Monocular project. This project is currently in alpha, and this roadmap illustrates our plan to get to a stable release. It may change between now and then.
+This is the official roadmap for the Monocular project. This project is currently in beta, and this roadmap illustrates our plan to get to a stable release. It may change between now and then.
 
 ## Beta releases (0.x)
 ### 0.2.1 [[Released](https://github.com/helm/monocular/releases/tag/v0.2.1)]
@@ -11,12 +11,19 @@ This is the official roadmap for the Monocular project. This project is currentl
 - Hide Charts marked as deprecated
 - Chart list view and deployments view design rehaul
 
-### 0.4.0
+### 0.4.0 [[Released](https://github.com/helm/monocular/releases/tag/v0.4.0)]
 - Add custom repositories from UI/API
-- Support self-signed certificates for internal repositories
+- Redis backend for cache
+- Version number shown in homepage
+- Ability to specify a namespace other than default when installing a chart
+
+### 0.5.0
+- Authentication with Monocular using OAuth providers (GitHub, Facebook, Twitter, Google...)
+- New database backend for persisting user data and sessions
 
 ## Stable releases (1.x)
 ## 1.0.0
+- Support self-signed certificates for internal repositories
 - Authentication and Authorization
 - Star/rate and review Charts
 - Configure values on install
