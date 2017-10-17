@@ -20,7 +20,6 @@ This is the official roadmap for the Monocular project. This project is currentl
 ### 0.5.0
 - Authentication with Monocular using OAuth providers (GitHub, Facebook, Twitter, Google...)
 - New database backend for persisting user data and sessions
-- Star/rate and review charts
 
 ### 0.6.0
 - Improve repository indexing and caching - move to background workers
